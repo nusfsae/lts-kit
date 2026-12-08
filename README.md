@@ -35,5 +35,11 @@ The runner assembles a temporary `+lts/+util` package sandbox in `build/`
 
 - `main` — stable, release-only; advances only via the release cascade from the main `lts` repository. `staging` — where PRs from forks land.
 - All development is done on forks; see [CONTRIBUTING.md](CONTRIBUTING.md).
-- Contract and repository-split context:
-  <https://jyjh.github.io/lts/repo-split/>
+## Documentation
+
+All LTS documentation lives at <https://nusfsae.github.io/docs/lts/> (source: [`nusfsae/docs`](https://github.com/nusfsae/docs)):
+
+- [Kit component overview](https://nusfsae.github.io/docs/lts/main-simulation/components/kit/)
+- [Repositories & Sync](https://nusfsae.github.io/docs/lts/repos-contracts/repos/)
+- [Component Contracts](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/)
+- [Repository Split Plan & Decision Log](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)
